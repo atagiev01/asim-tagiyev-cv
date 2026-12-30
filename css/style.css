@@ -1,0 +1,42 @@
+*{box-sizing:border-box;min-width:0;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:#fff;color:#000;color-scheme:light;font:17px/1.6 Inter,"Segoe UI",Arial,sans-serif;overflow-x:clip}
+a{color:inherit;text-decoration:none}
+nav a:hover,a:hover h3,.ct a:hover{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:5px}
+:focus-visible{outline:2px solid currentColor;outline-offset:4px}
+ul{list-style:none}
+
+/* Fon şəkli */
+header{position:relative;isolation:isolate;overflow:hidden;background:#000;color:#fff;min-height:min(100vh,760px);display:flex;flex-direction:column;justify-content:space-between;gap:40px;padding:18px max(5vw,20px) clamp(32px,5vw,64px)}
+header img{position:absolute;z-index:-1}
+.blur{inset:-60px;width:calc(100% + 120px);height:calc(100% + 120px);object-fit:cover;filter:blur(36px) brightness(.42)}
+.me{right:0;top:0;height:100%;width:min(62%,640px);object-fit:cover;object-position:50% 25%;-webkit-mask:linear-gradient(90deg,transparent,#000 42%);mask:linear-gradient(90deg,transparent,#000 42%)}
+nav{display:flex;flex-wrap:wrap;gap:0 24px}
+nav a{display:flex;align-items:center;min-height:44px;font-weight:500}
+.tx{max-width:min(560px,56%)}
+h1{font-size:clamp(46px,7.6vw,104px);line-height:.98;font-weight:700;letter-spacing:-.045em}
+.role{font-size:clamp(20px,2.2vw,26px);line-height:1.3;font-weight:500;margin:18px 0 14px}
+
+/* Bölmələr */
+section,footer{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.4fr);gap:20px 5vw;padding:clamp(44px,6vw,84px) max(5vw,20px)}
+section+section{border-top:1px solid #000}
+h2{font-size:clamp(28px,3.2vw,40px);line-height:1.1;letter-spacing:-.03em}
+h3{font-size:20px;line-height:1.3;font-weight:700;letter-spacing:-.01em}
+.row{display:block}.row+.row{margin-top:30px}
+.row p{max-width:60ch;color:#444}
+small{font-size:15px;color:#444}
+#biliklerim ul{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px 20px;font-size:20px;font-weight:500}
+
+/* Əlaqə */
+footer{background:#000;color:#fff}
+footer h2{grid-row:1/4}
+.ct a{grid-column:2;font-size:clamp(20px,3vw,36px);font-weight:500;letter-spacing:-.02em;line-height:1.5;overflow-wrap:anywhere}
+
+@media(max-width:640px){
+header{min-height:0;padding-bottom:36px;gap:88vw}
+.me{width:100%;height:auto;aspect-ratio:3/4;-webkit-mask:linear-gradient(#000 60%,transparent);mask:linear-gradient(#000 60%,transparent)}
+.blur{filter:blur(36px) brightness(.2)}
+.tx{max-width:none}nav{gap:0 18px;text-shadow:0 1px 8px #000}
+section,footer{grid-template-columns:minmax(0,1fr)}footer h2{grid-row:auto}.ct a{grid-column:1}
+#biliklerim ul{grid-template-columns:repeat(2,minmax(0,1fr));font-size:18px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
