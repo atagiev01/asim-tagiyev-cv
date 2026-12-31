@@ -8,9 +8,10 @@ ul{list-style:none}
 
 /* Fon şəkli */
 header{position:relative;isolation:isolate;overflow:hidden;background:#000;color:#fff;min-height:min(100vh,760px);display:flex;flex-direction:column;justify-content:space-between;gap:40px;padding:18px max(5vw,20px) clamp(32px,5vw,64px)}
+header picture{position:absolute;inset:0;z-index:-1}
 header img{position:absolute;z-index:-1;will-change:translate}
-.blur{inset:-60px;width:calc(100% + 120px);height:calc(100% + 120px);object-fit:cover;filter:blur(36px) brightness(.42)}
-.me{right:0;top:0;height:100%;width:min(62%,640px);object-fit:cover;object-position:50% 25%;-webkit-mask:linear-gradient(90deg,transparent,#000 42%);mask:linear-gradient(90deg,transparent,#000 42%)}
+.blur{inset:0;width:100%;height:100%;object-fit:cover}
+.me{right:0;top:0;height:100%;width:min(62%,640px);object-fit:cover;object-position:50% 25%}
 nav{display:flex;flex-wrap:wrap;justify-content:center;gap:0 24px}
 nav a{display:flex;align-items:center;min-height:44px;font-weight:500}
 .tx{max-width:min(660px,56%)}
@@ -34,8 +35,8 @@ footer h2{grid-row:1/3}
 
 @media(max-width:640px){
 header{min-height:0;padding-bottom:36px;gap:88vw}
-.me{width:100%;height:auto;aspect-ratio:3/4;-webkit-mask:linear-gradient(#000 60%,transparent);mask:linear-gradient(#000 60%,transparent)}
-.blur{filter:blur(36px) brightness(.2)}
+.me{width:100%;height:auto;aspect-ratio:3/4}
+.blur{opacity:.45}
 .tx{max-width:none}nav{gap:0 18px;text-shadow:0 1px 8px #000}
 section,footer{grid-template-columns:minmax(0,1fr)}footer h2{grid-row:auto}.ct a{grid-column:1}
 #biliklerim ul{grid-template-columns:repeat(2,minmax(0,1fr));font-size:22px}}

@@ -7,7 +7,7 @@ Bir səhifəlik CV və portfolio saytı. HTML, CSS və JavaScript; quraşdırma 
 - `index.html` – mətnlər və bölmələr
 - `css/style.css` – görünüş
 - `js/main.js` – bölmələrin yumşaq görünməsi
-- `images/asim.jpg` – fon şəkli (daha böyük şəkil varsa, eyni adla əvəz edin)
+- `images/` – fon şəkilləri; `asim.jpg` orijinaldır, qalanları ondan hazırlanıb
 
 ## Kompüterdə açmaq
 
