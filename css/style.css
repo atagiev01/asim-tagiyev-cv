@@ -39,7 +39,7 @@ header{min-height:0;padding-bottom:36px;gap:88vw}
 .blur{opacity:.45}
 .tx{max-width:none}nav{gap:0 18px;text-shadow:0 1px 8px #000}
 section,footer{grid-template-columns:minmax(0,1fr)}footer h2{grid-row:auto}.ct a{grid-column:1}
-#biliklerim ul{grid-template-columns:repeat(2,minmax(0,1fr));font-size:22px}}
+#biliklerim ul{grid-template-columns:max-content minmax(0,1fr);gap:10px clamp(24px,9vw,44px);font-size:clamp(18px,5.4vw,22px);white-space:nowrap}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 
 /* Hərəkət */
