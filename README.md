@@ -1,11 +1,12 @@
 # Asim Tağıyev – CV saytı
 
-Bir səhifəlik CV və portfolio saytı. HTML və CSS; quraşdırma (build) tələb etmir.
+Bir səhifəlik CV və portfolio saytı. HTML, CSS və JavaScript; quraşdırma (build) tələb etmir.
 
 ## Fayllar
 
 - `index.html` – mətnlər və bölmələr
 - `css/style.css` – görünüş
+- `js/main.js` – bölmələrin yumşaq görünməsi
 - `images/asim.jpg` – fon şəkli (daha böyük şəkil varsa, eyni adla əvəz edin)
 
 ## Kompüterdə açmaq

@@ -40,3 +40,18 @@ header{min-height:0;padding-bottom:36px;gap:88vw}
 section,footer{grid-template-columns:minmax(0,1fr)}footer h2{grid-row:auto}.ct a{grid-column:1}
 #biliklerim ul{grid-template-columns:repeat(2,minmax(0,1fr));font-size:22px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* Hərəkət */
+nav a{position:relative}
+nav a::after{content:"";position:absolute;left:0;right:0;bottom:6px;height:2px;background:currentColor;transform:scaleX(0);transform-origin:left;transition:transform .35s ease}
+nav a:hover::after,nav a:focus-visible::after{transform:none}
+nav a:hover{text-decoration:none}
+@media(prefers-reduced-motion:no-preference){
+@keyframes up{from{opacity:0;transform:translateY(28px)}}
+@keyframes zoom{from{transform:scale(1.07)}}
+h1,.role,.tx p,nav{animation:up .9s cubic-bezier(.2,.7,.2,1) backwards}
+.role{animation-delay:.15s}.tx p:last-child{animation-delay:.3s}nav{animation-delay:.45s}
+.me{animation:zoom 2.2s cubic-bezier(.2,.7,.2,1);transform-origin:60% 40%}
+.wait{opacity:0;transform:translateY(32px)}
+.show{transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}}
+@media print{.wait{opacity:1;transform:none}}
